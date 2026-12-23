@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "0f9e5b973663ae4fa7bd18ad31317a1d",
+    "content-hash": "836e17cbc520c703773b7f7a57e6fef8",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -5954,62 +5954,6 @@
             "published-time": "2026-11-08T23:45:35+00:00"
         },
         {
-            "name": "drupal/entitygroupfield",
-            "version": "2.0.0-rc1",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/entitygroupfield.git",
-                "reference": "2.0.0-rc1"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/entitygroupfield-2.0.0-rc1.zip",
-                "reference": "2.0.0-rc1",
-                "shasum": "6e20f8639c597d29658a9bdc3ed2aba984f521f2"
-            },
-            "require": {
-                "drupal/core": "^9.2 || ^10 || ^11",
-                "drupal/group": "^2.0 || ^3.0"
-            },
-            "require-dev": {
-                "drupal/variationcache": "~1.0"
-            },
-            "type": "drupal-module",
-            "extra": {
-                "drupal": {
-                    "version": "2.0.0-rc1",
-                    "datestamp": "1762562467",
-                    "security-coverage": {
-                        "status": "not-covered",
-                        "message": "RC releases are not covered by Drupal security advisories."
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "authors": [
-                {
-                    "name": "Derek Wright",
-                    "homepage": "https://www.drupal.org/u/dww",
-                    "role": "Maintainer"
-                },
-                {
-                    "name": "Ivan Duarte",
-                    "homepage": "https://www.drupal.org/u/jidrone",
-                    "role": "Co-Maintainer"
-                }
-            ],
-            "description": "Defines a field to view and edit the groups associated with content.",
-            "homepage": "http://drupal.org/project/entitygroupfield",
-            "support": {
-                "source": "https://git.drupalcode.org/project/entitygroupfield",
-                "issues": "https://drupal.org/project/issues/entitygroupfield"
-            },
-            "published-time": "2025-11-08T00:39:37+00:00"
-        },
-        {
             "name": "drupal/field_group",
             "version": "3.6.0",
             "source": {
@@ -6280,65 +6224,6 @@
                 "source": "https://git.drupalcode.org/project/field_widget_actions"
             },
             "published-time": "2026-09-25T11:05:30+00:00"
-        },
-        {
-            "name": "drupal/flexible_permissions",
-            "version": "2.0.1",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/flexible_permissions.git",
-                "reference": "2.0.1"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/flexible_permissions-2.0.1.zip",
-                "reference": "2.0.1",
-                "shasum": "382ad20c674a6c07974d411e767310166851a0a8"
-            },
-            "require": {
-                "drupal/core": "^10.3 || ^11"
-            },
-            "require-dev": {
-                "jangregor/phpstan-prophecy": "^1.0"
-            },
-            "type": "drupal-module",
-            "extra": {
-                "drupal": {
-                    "version": "2.0.1",
-                    "datestamp": "1726835397",
-                    "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "authors": [
-                {
-                    "name": "Kristiaan Van den Eynde",
-                    "homepage": "https://www.drupal.org/u/kristiaanvandeneynde",
-                    "role": "Maintainer"
-                },
-                {
-                    "name": "Mathias Wächter",
-                    "homepage": "https://www.drupal.org/u/mef",
-                    "role": "Maintainer"
-                }
-            ],
-            "description": "This module allows you to gather, calculate and cache permissions from a myriad of sources",
-            "homepage": "http://drupal.org/project/flexible_permissions",
-            "keywords": [
-                "Access control",
-                "Minimally maintained"
-            ],
-            "support": {
-                "source": "https://git.drupalcode.org/project/flexible_permissions",
-                "issues": "https://drupal.org/project/issues/flexible_permissions"
-            },
-            "published-time": "2024-09-20T12:29:49+00:00"
         },
         {
             "name": "drupal/flood_control",
@@ -6683,84 +6568,6 @@
             "published-time": "2025-04-30T14:38:43+00:00"
         },
         {
-            "name": "drupal/gcontent_moderation",
-            "version": "3.0.0-beta1",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/gcontent_moderation.git",
-                "reference": "3.0.0-beta1"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/gcontent_moderation-3.0.0-beta1.zip",
-                "reference": "3.0.0-beta1",
-                "shasum": "925cd1d4baf53b03b436c37fa959b9f8fff9de8f"
-            },
-            "require": {
-                "drupal/core": "^10 || ^11",
-                "drupal/group": "^3.3"
-            },
-            "type": "drupal-module",
-            "extra": {
-                "drupal": {
-                    "version": "3.0.0-beta1",
-                    "datestamp": "1747755110",
-                    "security-coverage": {
-                        "status": "not-covered",
-                        "message": "Beta releases are not covered by Drupal security advisories."
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "authors": [
-                {
-                    "name": "Jaap Jan Koster",
-                    "homepage": "https://www.drupal.org/u/jaapjan",
-                    "role": "Maintainer"
-                },
-                {
-                    "name": "Bram ten Hove",
-                    "homepage": "https://www.drupal.org/u/bramtenhove",
-                    "role": "Maintainer"
-                },
-                {
-                    "name": "Hernâni Borges de Freitas",
-                    "homepage": "https://www.drupal.org/u/hernani",
-                    "role": "Maintainer"
-                },
-                {
-                    "name": "Alexander Varwijk",
-                    "homepage": "https://www.drupal.org/u/kingdutch",
-                    "role": "Maintainer"
-                },
-                {
-                    "name": "Mohammed Nassar",
-                    "homepage": "https://www.drupal.org/u/msnassar",
-                    "role": "Maintainer"
-                },
-                {
-                    "name": "Naveen Valecha",
-                    "homepage": "https://www.drupal.org/u/naveenvalecha",
-                    "role": "Maintainer"
-                },
-                {
-                    "name": "Ronald te Brake",
-                    "homepage": "https://www.drupal.org/u/ronaldtebrake",
-                    "role": "Maintainer"
-                }
-            ],
-            "description": "Enable Content Moderation workflow transitions to be used by group members",
-            "homepage": "https://www.drupal.org/project/gcontent_moderation",
-            "support": {
-                "source": "https://git.drupalcode.org/project/gcontent_moderation",
-                "issues": "https://www.drupal.org/project/issues/gcontent_moderation"
-            },
-            "published-time": "2025-05-20T15:31:44+00:00"
-        },
-        {
             "name": "drupal/geocoder",
             "version": "4.38.0",
             "source": {
@@ -7002,6 +6809,74 @@
             "published-time": "2026-12-21T12:22:16+00:00"
         },
         {
+            "name": "drupal/gin_toolbar",
+            "version": "3.0.4",
+            "source": {
+                "type": "git",
+                "url": "https://git.drupalcode.org/project/gin_toolbar.git",
+                "reference": "3.0.4"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://ftp.drupal.org/files/projects/gin_toolbar-3.0.4.zip",
+                "reference": "3.0.4",
+                "shasum": "bd7efaac684ce29be3bb4af8e40c93281f466f6d"
+            },
+            "require": {
+                "drupal/core": "^11.2"
+            },
+            "require-dev": {
+                "drupal/gin": "^5.0.17"
+            },
+            "type": "drupal-module",
+            "extra": {
+                "drupal": {
+                    "version": "3.0.4",
+                    "datestamp": "1797956400",
+                    "security-coverage": {
+                        "status": "covered",
+                        "message": "Covered by Drupal's security advisory policy"
+                    }
+                }
+            },
+            "notification-url": "https://packages.drupal.org/8/downloads",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "Sascha Eggenberger (saschaeggi)",
+                    "homepage": "https://www.drupal.org/u/saschaeggi",
+                    "role": "Maintainer"
+                },
+                {
+                    "name": "saschaeggi",
+                    "homepage": "https://www.drupal.org/user/1999056"
+                }
+            ],
+            "description": "Gin Toolbar for Frontend use",
+            "homepage": "https://www.drupal.org/project/gin_toolbar",
+            "keywords": [
+                "Administration tools",
+                "Drupal"
+            ],
+            "support": {
+                "source": "http://cgit.drupalcode.org/gin_toolbar",
+                "issues": "https://www.drupal.org/project/issues/gin_toolbar"
+            },
+            "funding": [
+                {
+                    "type": "github",
+                    "url": "https://github.com/sponsors/saschaeggi"
+                },
+                {
+                    "type": "other",
+                    "url": "https://paypal.me/saschaeggi"
+                }
+            ],
+            "published-time": "2026-12-22T16:19:40+00:00"
+        },
+        {
             "name": "drupal/google_tag",
             "version": "2.1.0",
             "source": {
@@ -7080,32 +6955,29 @@
         },
         {
             "name": "drupal/group",
-            "version": "3.4.0",
+            "version": "4.0.0",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/group.git",
-                "reference": "3.4.0"
+                "reference": "4.0.0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/group-3.4.0.zip",
-                "reference": "3.4.0",
-                "shasum": "cdf02e722098c68889d7a87628b44efa33332c7e"
+                "url": "https://ftp.drupal.org/files/projects/group-4.0.0.zip",
+                "reference": "4.0.0",
+                "shasum": "27188ed71cf963409ec0f3857be6eea9f44b1c74"
             },
             "require": {
-                "drupal/core": "^11.4",
-                "drupal/entity": "^1.2",
-                "drupal/flexible_permissions": "^2.0"
+                "drupal/core": "^11.4 || ^12"
             },
             "require-dev": {
-                "drupal/variationcache": "^1.5",
                 "jangregor/phpstan-prophecy": "^2.0"
             },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "3.4.0",
-                    "datestamp": "1797262979",
+                    "version": "4.0.0",
+                    "datestamp": "1797256183",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -7137,126 +7009,7 @@
                 "source": "https://git.drupalcode.org/project/group",
                 "issues": "https://drupal.org/project/issues/group"
             },
-            "published-time": "2026-12-14T15:41:37+00:00"
-        },
-        {
-            "name": "drupal/group_content_menu",
-            "version": "3.0.8",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/group_content_menu.git",
-                "reference": "3.0.8"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/group_content_menu-3.0.8.zip",
-                "reference": "3.0.8",
-                "shasum": "dd3574ccefaf0e8b20e7103a33fe4e20bdfeaea4"
-            },
-            "require": {
-                "drupal/core": "^10.3 || >=11.1.7 <11.2 || ^11.2",
-                "drupal/group": "^3.0@beta"
-            },
-            "require-dev": {
-                "drupal/tmgmt": "^1"
-            },
-            "type": "drupal-module",
-            "extra": {
-                "drupal": {
-                    "version": "3.0.8",
-                    "datestamp": "1767282481",
-                    "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0+"
-            ],
-            "authors": [
-                {
-                    "name": "Lucas Hedding",
-                    "homepage": "https://www.drupal.org/u/heddn",
-                    "role": "Maintainer"
-                },
-                {
-                    "name": "ghost of drupal past",
-                    "homepage": "https://www.drupal.org/user/3619592"
-                },
-                {
-                    "name": "heddn",
-                    "homepage": "https://www.drupal.org/user/1463982"
-                }
-            ],
-            "description": "Provides features for a menu per group",
-            "homepage": "https://www.drupal.org/project/group_content_menu",
-            "keywords": [
-                "Administration tools",
-                "Drupal"
-            ],
-            "support": {
-                "source": "https://git.drupalcode.org/project/group_content_menu",
-                "issues": "https://www.drupal.org/project/issues/group_content_menu"
-            },
-            "published-time": "2026-01-01T15:47:56+00:00"
-        },
-        {
-            "name": "drupal/group_term",
-            "version": "4.1.3",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/group_term.git",
-                "reference": "4.1.3"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/group_term-4.1.3.zip",
-                "reference": "4.1.3",
-                "shasum": "55001b5783ae141966b0ab0768b0c00e4fe2ff57"
-            },
-            "require": {
-                "drupal/core": "^10.3 || ^11",
-                "drupal/group": "^3.0"
-            },
-            "type": "drupal-module",
-            "extra": {
-                "drupal": {
-                    "version": "4.1.3",
-                    "datestamp": "1743632539",
-                    "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "authors": [
-                {
-                    "name": "Nikolay Lobachev",
-                    "homepage": "https://www.drupal.org/u/lobsterr",
-                    "role": "Maintainer"
-                },
-                {
-                    "name": "lobsterr",
-                    "homepage": "https://www.drupal.org/user/645020"
-                },
-                {
-                    "name": "mbovan",
-                    "homepage": "https://www.drupal.org/user/3149657"
-                }
-            ],
-            "description": "Enables Group functionality for the Taxonomy terms module.",
-            "homepage": "https://www.drupal.org/project/group_term",
-            "support": {
-                "source": "https://git.drupalcode.org/project/group_term",
-                "issues": "https://www.drupal.org/project/issues/group_term"
-            },
-            "published-time": "2025-04-02T22:22:13+00:00"
+            "published-time": "2026-12-14T13:49:23+00:00"
         },
         {
             "name": "drupal/honeypot",
@@ -7424,6 +7177,177 @@
                 "source": "https://git.drupalcode.org/project/inline_entity_form"
             },
             "published-time": "2026-11-18T10:51:20+00:00"
+        },
+        {
+            "name": "drupal/jquery_ui",
+            "version": "1.8.0",
+            "source": {
+                "type": "git",
+                "url": "https://git.drupalcode.org/project/jquery_ui.git",
+                "reference": "8.x-1.8"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://ftp.drupal.org/files/projects/jquery_ui-8.x-1.8.zip",
+                "reference": "8.x-1.8",
+                "shasum": "a53e99216a81d1e35fa357885656a2cf420f1a6a"
+            },
+            "require": {
+                "drupal/core": "^9.2 || ^10 || ^11"
+            },
+            "type": "drupal-module",
+            "extra": {
+                "drupal": {
+                    "version": "8.x-1.8",
+                    "datestamp": "1758954737",
+                    "security-coverage": {
+                        "status": "covered",
+                        "message": "Covered by Drupal's security advisory policy"
+                    }
+                }
+            },
+            "notification-url": "https://packages.drupal.org/8/downloads",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "bnjmnm",
+                    "homepage": "https://www.drupal.org/user/2369194"
+                },
+                {
+                    "name": "jjeff",
+                    "homepage": "https://www.drupal.org/user/17190"
+                },
+                {
+                    "name": "lauriii",
+                    "homepage": "https://www.drupal.org/user/1078742"
+                },
+                {
+                    "name": "litwol",
+                    "homepage": "https://www.drupal.org/user/78134"
+                },
+                {
+                    "name": "mfb",
+                    "homepage": "https://www.drupal.org/user/12302"
+                },
+                {
+                    "name": "mfer",
+                    "homepage": "https://www.drupal.org/user/25701"
+                },
+                {
+                    "name": "mikelutz",
+                    "homepage": "https://www.drupal.org/user/2972409"
+                },
+                {
+                    "name": "nod_",
+                    "homepage": "https://www.drupal.org/user/598310"
+                },
+                {
+                    "name": "phenaproxima",
+                    "homepage": "https://www.drupal.org/user/205645"
+                },
+                {
+                    "name": "rajeshreeputra",
+                    "homepage": "https://www.drupal.org/user/3418561"
+                },
+                {
+                    "name": "robloach",
+                    "homepage": "https://www.drupal.org/user/61114"
+                },
+                {
+                    "name": "sun",
+                    "homepage": "https://www.drupal.org/user/54136"
+                },
+                {
+                    "name": "webchick",
+                    "homepage": "https://www.drupal.org/user/24967"
+                },
+                {
+                    "name": "wim leers",
+                    "homepage": "https://www.drupal.org/user/99777"
+                },
+                {
+                    "name": "zrpnr",
+                    "homepage": "https://www.drupal.org/user/1448368"
+                }
+            ],
+            "description": "Provides jQuery UI library.",
+            "homepage": "https://www.drupal.org/project/jquery_ui",
+            "keywords": [
+                "Developer tools",
+                "Minimally maintained"
+            ],
+            "support": {
+                "source": "https://git.drupalcode.org/project/jquery_ui"
+            },
+            "published-time": "2025-09-27T06:32:10+00:00"
+        },
+        {
+            "name": "drupal/jquery_ui_resizable",
+            "version": "2.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://git.drupalcode.org/project/jquery_ui_resizable.git",
+                "reference": "2.1.0"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://ftp.drupal.org/files/projects/jquery_ui_resizable-2.1.0.zip",
+                "reference": "2.1.0",
+                "shasum": "f1f15c5fe01f11e5348d502e2df836d0c492f507"
+            },
+            "require": {
+                "drupal/core": "^9.2 || ^10 || ^11",
+                "drupal/jquery_ui": "^1.7"
+            },
+            "type": "drupal-module",
+            "extra": {
+                "drupal": {
+                    "version": "2.1.0",
+                    "datestamp": "1717031358",
+                    "security-coverage": {
+                        "status": "covered",
+                        "message": "Covered by Drupal's security advisory policy"
+                    }
+                }
+            },
+            "notification-url": "https://packages.drupal.org/8/downloads",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "bnjmnm",
+                    "homepage": "https://www.drupal.org/user/2369194"
+                },
+                {
+                    "name": "lauriii",
+                    "homepage": "https://www.drupal.org/user/1078742"
+                },
+                {
+                    "name": "nod_",
+                    "homepage": "https://www.drupal.org/user/598310"
+                },
+                {
+                    "name": "phenaproxima",
+                    "homepage": "https://www.drupal.org/user/205645"
+                },
+                {
+                    "name": "zrpnr",
+                    "homepage": "https://www.drupal.org/user/1448368"
+                }
+            ],
+            "description": "Provides jQuery UI Resizable library.",
+            "homepage": "https://www.drupal.org/project/jquery_ui_resizable",
+            "keywords": [
+                "Actively maintained",
+                "Developer tools"
+            ],
+            "support": {
+                "source": "https://git.drupalcode.org/project/jquery_ui_resizable"
+            },
+            "published-time": "2024-05-30T01:08:35+00:00"
         },
         {
             "name": "drupal/js_cookie",
@@ -10172,61 +10096,6 @@
                 "source": "https://git.drupalcode.org/project/state_machine"
             },
             "published-time": "2026-11-17T16:46:50+00:00"
-        },
-        {
-            "name": "drupal/subgroup",
-            "version": "3.1.0",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/subgroup.git",
-                "reference": "3.1.0"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/subgroup-3.1.0.zip",
-                "reference": "3.1.0",
-                "shasum": "2e5c09e0772ea678d68d741421875db356f96112"
-            },
-            "require": {
-                "drupal/core": "^10.3 || ^11",
-                "drupal/group": "^3.0"
-            },
-            "require-dev": {
-                "jangregor/phpstan-prophecy": "^1.0"
-            },
-            "type": "drupal-module",
-            "extra": {
-                "drupal": {
-                    "version": "3.1.0",
-                    "datestamp": "1736932166",
-                    "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "authors": [
-                {
-                    "name": "Kristiaan Van den Eynde",
-                    "homepage": "https://www.drupal.org/u/kristiaanvandeneynde",
-                    "role": "Maintainer"
-                }
-            ],
-            "description": "Allows you to structure groups into a hierarchical tree with permissions inheriting up or down",
-            "homepage": "https://drupal.org/project/subgroup",
-            "keywords": [
-                "Access control",
-                "Minimally maintained"
-            ],
-            "support": {
-                "source": "https://git.drupalcode.org/project/subgroup",
-                "issues": "https://drupal.org/project/issues/subgroup"
-            },
-            "published-time": "2025-01-15T09:09:20+00:00"
         },
         {
             "name": "drupal/svg_image",
@@ -18787,9 +18656,7 @@
     "minimum-stability": "alpha",
     "stability-flags": {
         "drupal/crm": 10,
-        "drupal/entitygroupfield": 5,
         "drupal/front": 10,
-        "drupal/gcontent_moderation": 10,
         "drupal/project_browser": 15,
         "drupal/pwa": 10,
         "drupal/rabbit_hole": 10,
