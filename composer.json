@@ -51,8 +51,6 @@
         "drupal/front": "^10.0@beta",
         "drupal/gin_toolbar": "^3.0",
         "drupal/group": "4.0",
-        "drupal/jquery_ui": "^1.8",
-        "drupal/jquery_ui_resizable": "^2.1",
         "drupal/menu_per_role": "^1.8",
         "drupal/pantheon_advanced_page_cache": "^2.3.1",
         "drupal/pathauto": "^1.14",
